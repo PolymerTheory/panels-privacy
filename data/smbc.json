@@ -1,7 +1,17 @@
 {
   "source": "smbc",
-  "updatedAt": "2026-11-29T15:04:52Z",
+  "updatedAt": "2026-11-29T22:28:19Z",
   "comics": [
+    {
+      "id": "smbc-pray-3",
+      "title": "Pray",
+      "pageUrl": "https://www.smbc-comics.com/comic/pray-3",
+      "imageUrl": "https://www.smbc-comics.com/comics/1795915253-20261129.webp",
+      "altText": "Watch over him lord, for he is as trainwrecks are.",
+      "publishDate": "2026-11-29",
+      "sortIndex": 1795969200,
+      "bonusPageUrl": "https://www.smbc-comics.com/comic/pray-3"
+    },
     {
       "id": "smbc-mustache",
       "title": "Mustache",
