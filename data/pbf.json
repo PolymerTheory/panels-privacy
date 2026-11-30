@@ -1,7 +1,16 @@
 {
   "source": "pbf",
-  "updatedAt": "2026-11-30T06:18:12Z",
+  "updatedAt": "2026-11-30T20:49:45Z",
   "comics": [
+    {
+      "id": "pbf-substitute-torture",
+      "title": "Substitute Torture",
+      "pageUrl": "https://pbfcomics.com/comics/substitute-torture",
+      "imageUrl": "https://pbfcomics.com/wp-content/uploads/2026/11/PBF-Substitute_Torture.png",
+      "altText": null,
+      "publishDate": "2026-11-01",
+      "sortIndex": 1793491200
+    },
     {
       "id": "pbf-seed-shanty",
       "title": "Seed Shanty",

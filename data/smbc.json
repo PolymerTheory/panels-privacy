@@ -1,7 +1,17 @@
 {
   "source": "smbc",
-  "updatedAt": "2026-11-30T06:18:10Z",
+  "updatedAt": "2026-11-30T20:49:43Z",
   "comics": [
+    {
+      "id": "smbc-nose-elf",
+      "title": "Nose Elf",
+      "pageUrl": "https://www.smbc-comics.com/comic/nose-elf",
+      "imageUrl": "https://www.smbc-comics.com/comics/1795996737-noseelf_ad.png",
+      "altText": "What did you think we were crazy? No self? Jesus.",
+      "publishDate": "2026-11-30",
+      "sortIndex": 1796056200,
+      "bonusPageUrl": "https://www.smbc-comics.com/comic/nose-elf"
+    },
     {
       "id": "smbc-pray-3",
       "title": "Pray",

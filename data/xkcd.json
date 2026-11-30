@@ -1,7 +1,16 @@
 {
   "source": "xkcd",
-  "updatedAt": "2026-11-30T06:18:09Z",
+  "updatedAt": "2026-11-30T20:49:42Z",
   "comics": [
+    {
+      "id": "xkcd-3331",
+      "title": "Home Advice",
+      "pageUrl": "https://xkcd.com/3331/",
+      "imageUrl": "https://imgs.xkcd.com/comics/home_advice.png",
+      "altText": "'Hi, I can recommend the sprinkler model I used when I had that same problem with a wooden crate in my basement.'",
+      "publishDate": "2026-11-30",
+      "sortIndex": 1795996800
+    },
     {
       "id": "xkcd-3330",
       "title": "Tiny Squirrels",
