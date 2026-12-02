@@ -1,7 +1,17 @@
 {
   "source": "smbc",
-  "updatedAt": "2026-12-01T10:23:26Z",
+  "updatedAt": "2026-12-02T10:08:52Z",
   "comics": [
+    {
+      "id": "smbc-kill-2",
+      "title": "Kill",
+      "pageUrl": "https://www.smbc-comics.com/comic/kill-2",
+      "imageUrl": "https://www.smbc-comics.com/comics/1796083095-20261201.webp",
+      "altText": "I wonder if any traders have this on their graves.",
+      "publishDate": "2026-12-01",
+      "sortIndex": 1796142000,
+      "bonusPageUrl": "https://www.smbc-comics.com/comic/kill-2"
+    },
     {
       "id": "smbc-nose-elf",
       "title": "Nose Elf",
