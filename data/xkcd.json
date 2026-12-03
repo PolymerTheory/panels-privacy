@@ -1,7 +1,16 @@
 {
   "source": "xkcd",
-  "updatedAt": "2026-12-02T10:08:51Z",
+  "updatedAt": "2026-12-03T14:29:27Z",
   "comics": [
+    {
+      "id": "xkcd-3332",
+      "title": "Dark Water",
+      "pageUrl": "https://xkcd.com/3332/",
+      "imageUrl": "https://imgs.xkcd.com/comics/dark_water.png",
+      "altText": "The universe is darker than your body is wet, and the universe contains more dark matter than water, but the fraction of the universe that's water is much larger than the fraction of your body that's dark matter.",
+      "publishDate": "2026-12-02",
+      "sortIndex": 1796169600
+    },
     {
       "id": "xkcd-3331",
       "title": "Home Advice",

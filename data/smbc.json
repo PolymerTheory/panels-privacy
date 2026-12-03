@@ -1,7 +1,17 @@
 {
   "source": "smbc",
-  "updatedAt": "2026-12-02T10:08:52Z",
+  "updatedAt": "2026-12-03T14:29:27Z",
   "comics": [
+    {
+      "id": "smbc-hem",
+      "title": "Hem",
+      "pageUrl": "https://www.smbc-comics.com/comic/hem",
+      "imageUrl": "https://www.smbc-comics.com/comics/1796083134-20261202.webp",
+      "altText": "Hemingway does okay but it kills him that Fitz's relationship drama gets so much engagement. ",
+      "publishDate": "2026-12-02",
+      "sortIndex": 1796228400,
+      "bonusPageUrl": "https://www.smbc-comics.com/comic/hem"
+    },
     {
       "id": "smbc-kill-2",
       "title": "Kill",
