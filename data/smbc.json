@@ -1,7 +1,17 @@
 {
   "source": "smbc",
-  "updatedAt": "2026-12-04T08:51:40Z",
+  "updatedAt": "2026-12-04T18:43:54Z",
   "comics": [
+    {
+      "id": "smbc-mona",
+      "title": "Mona",
+      "pageUrl": "https://www.smbc-comics.com/comic/mona",
+      "imageUrl": "https://www.smbc-comics.com/comics/1796349656-20261204.webp",
+      "altText": "Not to brag, but I have a BA in ASB.",
+      "publishDate": "2026-12-04",
+      "sortIndex": 1796402405,
+      "bonusPageUrl": "https://www.smbc-comics.com/comic/mona"
+    },
     {
       "id": "smbc-clip",
       "title": "Clip",
