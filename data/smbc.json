@@ -1,7 +1,17 @@
 {
   "source": "smbc",
-  "updatedAt": "2026-12-03T14:29:27Z",
+  "updatedAt": "2026-12-04T08:51:40Z",
   "comics": [
+    {
+      "id": "smbc-clip",
+      "title": "Clip",
+      "pageUrl": "https://www.smbc-comics.com/comic/clip",
+      "imageUrl": "https://www.smbc-comics.com/comics/1796260986-20261203.webp",
+      "altText": "Please, METR. I will personally pay for up to 2^12 paperclips.",
+      "publishDate": "2026-12-03",
+      "sortIndex": 1796314800,
+      "bonusPageUrl": "https://www.smbc-comics.com/comic/clip"
+    },
     {
       "id": "smbc-hem",
       "title": "Hem",
