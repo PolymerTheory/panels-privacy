@@ -1,7 +1,16 @@
 {
   "source": "xkcd",
-  "updatedAt": "2026-12-04T18:43:53Z",
+  "updatedAt": "2026-12-05T02:15:12Z",
   "comics": [
+    {
+      "id": "xkcd-3333",
+      "title": "Canal Construction",
+      "pageUrl": "https://xkcd.com/3333/",
+      "imageUrl": "https://imgs.xkcd.com/comics/canal_construction.png",
+      "altText": "It was put back in place fairly quickly after the canal was constructed, but after a few incidents over the years, there are now signs warning passengers transiting the canal not to grab the North America side and yank firmly.",
+      "publishDate": "2026-12-04",
+      "sortIndex": 1796342400
+    },
     {
       "id": "xkcd-3332",
       "title": "Dark Water",
