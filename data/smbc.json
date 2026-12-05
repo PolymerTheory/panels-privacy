@@ -1,7 +1,17 @@
 {
   "source": "smbc",
-  "updatedAt": "2026-12-05T12:56:04Z",
+  "updatedAt": "2026-12-05T21:42:54Z",
   "comics": [
+    {
+      "id": "smbc-fate",
+      "title": "Fate",
+      "pageUrl": "https://www.smbc-comics.com/comic/fate",
+      "imageUrl": "https://www.smbc-comics.com/comics/1796427610-20261205.webp",
+      "altText": "Later when he returns to slaughter he's way more chill about it.",
+      "publishDate": "2026-12-05",
+      "sortIndex": 1796487600,
+      "bonusPageUrl": "https://www.smbc-comics.com/comic/fate"
+    },
     {
       "id": "smbc-mona",
       "title": "Mona",
