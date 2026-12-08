@@ -1,7 +1,16 @@
 {
   "source": "xkcd",
-  "updatedAt": "2026-12-07T14:41:30Z",
+  "updatedAt": "2026-12-08T04:48:03Z",
   "comics": [
+    {
+      "id": "xkcd-3334",
+      "title": "Metacleaner",
+      "pageUrl": "https://xkcd.com/3334/",
+      "imageUrl": "https://imgs.xkcd.com/comics/metacleaner.png",
+      "altText": "UPDATE: I'm reading the metacleaner's maintenance manual and I've learned something very upsetting.",
+      "publishDate": "2026-12-07",
+      "sortIndex": 1796601600
+    },
     {
       "id": "xkcd-3333",
       "title": "Canal Construction",

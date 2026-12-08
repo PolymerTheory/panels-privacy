@@ -1,7 +1,17 @@
 {
   "source": "smbc",
-  "updatedAt": "2026-12-07T14:41:30Z",
+  "updatedAt": "2026-12-08T04:48:03Z",
   "comics": [
+    {
+      "id": "smbc-shared",
+      "title": "Shared",
+      "pageUrl": "https://www.smbc-comics.com/comic/shared",
+      "imageUrl": "https://www.smbc-comics.com/comics/1796616253-20261207.webp",
+      "altText": "The weird thing is when you can't tell if the left column is just a VR simulation or not.",
+      "publishDate": "2026-12-07",
+      "sortIndex": 1796660400,
+      "bonusPageUrl": "https://www.smbc-comics.com/comic/shared"
+    },
     {
       "id": "smbc-ego",
       "title": "Ego",
