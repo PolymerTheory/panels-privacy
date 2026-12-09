@@ -1,7 +1,17 @@
 {
   "source": "smbc",
-  "updatedAt": "2026-12-09T03:14:59Z",
+  "updatedAt": "2026-12-09T17:38:11Z",
   "comics": [
+    {
+      "id": "smbc-ray",
+      "title": "Ray",
+      "pageUrl": "https://www.smbc-comics.com/comic/ray",
+      "imageUrl": "https://www.smbc-comics.com/comics/1796699901-20261209.webp",
+      "altText": "My wife didn't think this was funny so I fired gamma rays in every direction.",
+      "publishDate": "2026-12-09",
+      "sortIndex": 1796833200,
+      "bonusPageUrl": "https://www.smbc-comics.com/comic/ray"
+    },
     {
       "id": "smbc-mantis",
       "title": "Mantis",
