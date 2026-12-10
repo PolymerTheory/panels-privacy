@@ -1,7 +1,16 @@
 {
   "source": "xkcd",
-  "updatedAt": "2026-12-09T17:38:11Z",
+  "updatedAt": "2026-12-10T07:21:08Z",
   "comics": [
+    {
+      "id": "xkcd-3335",
+      "title": "Restrictions",
+      "pageUrl": "https://xkcd.com/3335/",
+      "imageUrl": "https://imgs.xkcd.com/comics/restrictions.png",
+      "altText": "Making them do age verification is silly enough, but the real insult is giving them a CAPTCHA full of Earth objects that they barely remember.",
+      "publishDate": "2026-12-09",
+      "sortIndex": 1796774400
+    },
     {
       "id": "xkcd-3334",
       "title": "Metacleaner",
