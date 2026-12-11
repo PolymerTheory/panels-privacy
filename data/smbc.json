@@ -1,7 +1,17 @@
 {
   "source": "smbc",
-  "updatedAt": "2026-12-10T07:21:08Z",
+  "updatedAt": "2026-12-11T01:06:45Z",
   "comics": [
+    {
+      "id": "smbc-cleo",
+      "title": "Cleo",
+      "pageUrl": "https://www.smbc-comics.com/comic/cleo",
+      "imageUrl": "https://www.smbc-comics.com/comics/1796865360-20261210.webp",
+      "altText": "Later they wrap their arms and feed each other hot pockets.",
+      "publishDate": "2026-12-10",
+      "sortIndex": 1796919600,
+      "bonusPageUrl": "https://www.smbc-comics.com/comic/cleo"
+    },
     {
       "id": "smbc-ray",
       "title": "Ray",
