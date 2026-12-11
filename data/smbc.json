@@ -1,7 +1,17 @@
 {
   "source": "smbc",
-  "updatedAt": "2026-12-11T01:06:45Z",
+  "updatedAt": "2026-12-11T17:39:27Z",
   "comics": [
+    {
+      "id": "smbc-yay",
+      "title": "Yay",
+      "pageUrl": "https://www.smbc-comics.com/comic/yay",
+      "imageUrl": "https://www.smbc-comics.com/comics/1796927851-20261211.webp",
+      "altText": "In the future, you have to meet the Amazon Man in secret to exchange one-time pads.",
+      "publishDate": "2026-12-11",
+      "sortIndex": 1797006000,
+      "bonusPageUrl": "https://www.smbc-comics.com/comic/yay"
+    },
     {
       "id": "smbc-cleo",
       "title": "Cleo",
