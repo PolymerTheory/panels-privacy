@@ -1,7 +1,16 @@
 {
   "source": "xkcd",
-  "updatedAt": "2026-12-11T17:39:26Z",
+  "updatedAt": "2026-12-12T09:10:02Z",
   "comics": [
+    {
+      "id": "xkcd-3336",
+      "title": "Bank Exchange",
+      "pageUrl": "https://xkcd.com/3336/",
+      "imageUrl": "https://imgs.xkcd.com/comics/bank_exchange.png",
+      "altText": "Sadly, regulations prohibit them from accepting most idle games, but their coverage is otherwise pretty good--I got a huge payout when I found an old Windows drive with my Space Cadet Pinball high scores.",
+      "publishDate": "2026-12-11",
+      "sortIndex": 1796947200
+    },
     {
       "id": "xkcd-3335",
       "title": "Restrictions",
