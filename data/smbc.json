@@ -1,7 +1,17 @@
 {
   "source": "smbc",
-  "updatedAt": "2026-12-12T09:10:03Z",
+  "updatedAt": "2026-12-13T01:48:03Z",
   "comics": [
+    {
+      "id": "smbc-language-7",
+      "title": "Language",
+      "pageUrl": "https://www.smbc-comics.com/comic/language-7",
+      "imageUrl": "https://www.smbc-comics.com/comics/1797040593-20261212.webp",
+      "altText": "Interestingly labor force participation stays at 100%",
+      "publishDate": "2026-12-12",
+      "sortIndex": 1797093000,
+      "bonusPageUrl": "https://www.smbc-comics.com/comic/language-7"
+    },
     {
       "id": "smbc-yay",
       "title": "Yay",
