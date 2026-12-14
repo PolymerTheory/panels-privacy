@@ -1,7 +1,17 @@
 {
   "source": "smbc",
-  "updatedAt": "2026-12-13T15:32:58Z",
+  "updatedAt": "2026-12-14T06:03:55Z",
   "comics": [
+    {
+      "id": "smbc-clearing",
+      "title": "Clearing",
+      "pageUrl": "https://www.smbc-comics.com/comic/clearing",
+      "imageUrl": "https://www.smbc-comics.com/comics/1797132099-20261213.webp",
+      "altText": "Tell me the answer or I'll show you my wetlab!",
+      "publishDate": "2026-12-13",
+      "sortIndex": 1797178800,
+      "bonusPageUrl": "https://www.smbc-comics.com/comic/clearing"
+    },
     {
       "id": "smbc-language-7",
       "title": "Language",
