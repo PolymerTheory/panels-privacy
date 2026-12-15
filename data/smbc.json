@@ -1,7 +1,17 @@
 {
   "source": "smbc",
-  "updatedAt": "2026-12-14T06:03:55Z",
+  "updatedAt": "2026-12-15T04:29:32Z",
   "comics": [
+    {
+      "id": "smbc-solved-2",
+      "title": "Solved",
+      "pageUrl": "https://www.smbc-comics.com/comic/solved-2",
+      "imageUrl": "https://www.smbc-comics.com/comics/1797229952-20261214.png",
+      "altText": "His last words are him gurgling that he doesn't get it.",
+      "publishDate": "2026-12-14",
+      "sortIndex": 1797265200,
+      "bonusPageUrl": "https://www.smbc-comics.com/comic/solved-2"
+    },
     {
       "id": "smbc-clearing",
       "title": "Clearing",

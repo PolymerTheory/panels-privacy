@@ -1,7 +1,16 @@
 {
   "source": "dinosaurcomics",
-  "updatedAt": "2026-12-14T06:03:57Z",
+  "updatedAt": "2026-12-15T04:29:35Z",
   "comics": [
+    {
+      "id": "dinosaurcomics-4554",
+      "title": "Dinosaur Comics",
+      "pageUrl": "https://qwantz.com/index.php?comic=4554",
+      "imageUrl": "https://qwantz.com/comics/comic2-5252.png",
+      "altText": null,
+      "publishDate": null,
+      "sortIndex": 393465600
+    },
     {
       "id": "dinosaurcomics-4553",
       "title": "Dinosaur Comics",
