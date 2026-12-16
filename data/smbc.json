@@ -1,7 +1,17 @@
 {
   "source": "smbc",
-  "updatedAt": "2026-12-15T04:29:32Z",
+  "updatedAt": "2026-12-16T01:55:09Z",
   "comics": [
+    {
+      "id": "smbc-aaa-2",
+      "title": "AAA",
+      "pageUrl": "https://www.smbc-comics.com/comic/aaa-2",
+      "imageUrl": "https://www.smbc-comics.com/comics/1797299037-20261215.webp",
+      "altText": "He also starts yelling about how he's flying whenever he gets on a plane.",
+      "publishDate": "2026-12-15",
+      "sortIndex": 1797351600,
+      "bonusPageUrl": "https://www.smbc-comics.com/comic/aaa-2"
+    },
     {
       "id": "smbc-solved-2",
       "title": "Solved",
