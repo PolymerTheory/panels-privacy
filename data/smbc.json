@@ -1,7 +1,17 @@
 {
   "source": "smbc",
-  "updatedAt": "2026-12-16T13:11:20Z",
+  "updatedAt": "2026-12-16T22:02:22Z",
   "comics": [
+    {
+      "id": "smbc-hook-2",
+      "title": "Hook",
+      "pageUrl": "https://www.smbc-comics.com/comic/hook-2",
+      "imageUrl": "https://www.smbc-comics.com/comics/1797388294-20261216.webp",
+      "altText": "The monster is appalled.",
+      "publishDate": "2026-12-16",
+      "sortIndex": 1797438600,
+      "bonusPageUrl": "https://www.smbc-comics.com/comic/hook-2"
+    },
     {
       "id": "smbc-aaa-2",
       "title": "AAA",

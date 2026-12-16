@@ -1,7 +1,16 @@
 {
   "source": "xkcd",
-  "updatedAt": "2026-12-16T13:11:20Z",
+  "updatedAt": "2026-12-16T22:02:21Z",
   "comics": [
+    {
+      "id": "xkcd-3338",
+      "title": "Internet Friends",
+      "pageUrl": "https://xkcd.com/3338/",
+      "imageUrl": "https://imgs.xkcd.com/comics/internet_friends.png",
+      "altText": "Hello, internet friends.",
+      "publishDate": "2026-12-16",
+      "sortIndex": 1797379200
+    },
     {
       "id": "xkcd-3337",
       "title": "Helicopter Tree Trimming",
