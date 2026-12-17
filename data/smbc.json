@@ -1,7 +1,17 @@
 {
   "source": "smbc",
-  "updatedAt": "2026-12-17T12:24:08Z",
+  "updatedAt": "2026-12-17T18:49:40Z",
   "comics": [
+    {
+      "id": "smbc-blush",
+      "title": "Blush",
+      "pageUrl": "https://www.smbc-comics.com/comic/blush",
+      "imageUrl": "https://www.smbc-comics.com/comics/1797476343-20261217.webp",
+      "altText": "Wonder what the instagram algorithm will do about the viscera.",
+      "publishDate": "2026-12-17",
+      "sortIndex": 1797524400,
+      "bonusPageUrl": "https://www.smbc-comics.com/comic/blush"
+    },
     {
       "id": "smbc-hook-2",
       "title": "Hook",
