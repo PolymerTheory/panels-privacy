@@ -1,7 +1,17 @@
 {
   "source": "smbc",
-  "updatedAt": "2026-12-18T10:27:09Z",
+  "updatedAt": "2026-12-18T17:24:21Z",
   "comics": [
+    {
+      "id": "smbc-ethics-10",
+      "title": "Ethics",
+      "pageUrl": "https://www.smbc-comics.com/comic/ethics-10",
+      "imageUrl": "https://www.smbc-comics.com/comics/1797564336-20261218.webp",
+      "altText": "Deontologists would make great kidnappers, but they're not allowed to :/",
+      "publishDate": "2026-12-18",
+      "sortIndex": 1797610800,
+      "bonusPageUrl": "https://www.smbc-comics.com/comic/ethics-10"
+    },
     {
       "id": "smbc-blush",
       "title": "Blush",
