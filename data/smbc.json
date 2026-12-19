@@ -1,7 +1,17 @@
 {
   "source": "smbc",
-  "updatedAt": "2026-12-19T13:51:38Z",
+  "updatedAt": "2026-12-19T18:06:48Z",
   "comics": [
+    {
+      "id": "smbc-below-2",
+      "title": "Below",
+      "pageUrl": "https://www.smbc-comics.com/comic/below-2",
+      "imageUrl": "https://www.smbc-comics.com/comics/1797644705-20261219.webp",
+      "altText": "Panel 4 is the greatest animal drawing of my career.",
+      "publishDate": "2026-12-19",
+      "sortIndex": 1797697200,
+      "bonusPageUrl": "https://www.smbc-comics.com/comic/below-2"
+    },
     {
       "id": "smbc-ethics-10",
       "title": "Ethics",
