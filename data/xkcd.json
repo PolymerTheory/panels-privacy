@@ -1,7 +1,16 @@
 {
   "source": "xkcd",
-  "updatedAt": "2026-12-19T01:00:44Z",
+  "updatedAt": "2026-12-19T07:28:26Z",
   "comics": [
+    {
+      "id": "xkcd-3339",
+      "title": "Monthly",
+      "pageUrl": "https://xkcd.com/3339/",
+      "imageUrl": "https://imgs.xkcd.com/comics/monthly.png",
+      "altText": "I don't see why they say to do a test restore from backup so often. A lot of the time it doesn't work and we lose everything!",
+      "publishDate": "2026-12-18",
+      "sortIndex": 1797552000
+    },
     {
       "id": "xkcd-3338",
       "title": "Internet Friends",
