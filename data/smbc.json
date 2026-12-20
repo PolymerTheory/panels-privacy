@@ -1,7 +1,17 @@
 {
   "source": "smbc",
-  "updatedAt": "2026-12-20T15:32:59Z",
+  "updatedAt": "2026-12-20T19:47:19Z",
   "comics": [
+    {
+      "id": "smbc-fact",
+      "title": "Fact",
+      "pageUrl": "https://www.smbc-comics.com/comic/fact",
+      "imageUrl": "https://www.smbc-comics.com/comics/1797738316-20261220.webp",
+      "altText": "One must imagine the Guy on Facebook happy.",
+      "publishDate": "2026-12-20",
+      "sortIndex": 1797783600,
+      "bonusPageUrl": "https://www.smbc-comics.com/comic/fact"
+    },
     {
       "id": "smbc-below-2",
       "title": "Below",
