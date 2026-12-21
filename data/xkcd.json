@@ -1,7 +1,16 @@
 {
   "source": "xkcd",
-  "updatedAt": "2026-12-21T04:01:16Z",
+  "updatedAt": "2026-12-21T14:16:48Z",
   "comics": [
+    {
+      "id": "xkcd-3340",
+      "title": "Landing Rockets",
+      "pageUrl": "https://xkcd.com/3340/",
+      "imageUrl": "https://imgs.xkcd.com/comics/landing_rockets.png",
+      "altText": "It's just that it's not on the aerospace licensing exam for Earth, so we never had to learn it.",
+      "publishDate": "2026-12-21",
+      "sortIndex": 1797811200
+    },
     {
       "id": "xkcd-3339",
       "title": "Monthly",
