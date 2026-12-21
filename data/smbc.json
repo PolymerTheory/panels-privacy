@@ -1,7 +1,17 @@
 {
   "source": "smbc",
-  "updatedAt": "2026-12-21T14:16:48Z",
+  "updatedAt": "2026-12-21T22:50:14Z",
   "comics": [
+    {
+      "id": "smbc-math-6",
+      "title": "Math",
+      "pageUrl": "https://www.smbc-comics.com/comic/math-6",
+      "imageUrl": "https://www.smbc-comics.com/comics/1797819486-20261221.webp",
+      "altText": "And don't get me started in the Shitegers.",
+      "publishDate": "2026-12-21",
+      "sortIndex": 1797870600,
+      "bonusPageUrl": "https://www.smbc-comics.com/comic/math-6"
+    },
     {
       "id": "smbc-fact",
       "title": "Fact",
