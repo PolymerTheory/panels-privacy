@@ -1,7 +1,17 @@
 {
   "source": "smbc",
-  "updatedAt": "2026-12-22T13:30:21Z",
+  "updatedAt": "2026-12-22T20:12:53Z",
   "comics": [
+    {
+      "id": "smbc-rex",
+      "title": "Rex",
+      "pageUrl": "https://www.smbc-comics.com/comic/rex",
+      "imageUrl": "https://www.smbc-comics.com/comics/1797902881-20261222.webp",
+      "altText": "It is my sincere hope that within my lifetime we at least do this to a Woolly Mammoth.",
+      "publishDate": "2026-12-22",
+      "sortIndex": 1797956400,
+      "bonusPageUrl": "https://www.smbc-comics.com/comic/rex"
+    },
     {
       "id": "smbc-math-6",
       "title": "Math",
