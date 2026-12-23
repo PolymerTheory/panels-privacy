@@ -1,7 +1,17 @@
 {
   "source": "smbc",
-  "updatedAt": "2026-12-23T17:01:23Z",
+  "updatedAt": "2026-12-23T22:35:11Z",
   "comics": [
+    {
+      "id": "smbc-mime-3",
+      "title": "Mime",
+      "pageUrl": "https://www.smbc-comics.com/comic/mime-3",
+      "imageUrl": "https://www.smbc-comics.com/comics/1798061726-20261224.webp",
+      "altText": "She knew.",
+      "publishDate": "2026-12-23",
+      "sortIndex": 1798063200,
+      "bonusPageUrl": "https://www.smbc-comics.com/comic/mime-3"
+    },
     {
       "id": "smbc-rex",
       "title": "Rex",
