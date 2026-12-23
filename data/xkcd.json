@@ -1,7 +1,16 @@
 {
   "source": "xkcd",
-  "updatedAt": "2026-12-23T08:30:58Z",
+  "updatedAt": "2026-12-23T17:01:23Z",
   "comics": [
+    {
+      "id": "xkcd-3341",
+      "title": "Observatory",
+      "pageUrl": "https://xkcd.com/3341/",
+      "imageUrl": "https://imgs.xkcd.com/comics/observatory.png",
+      "altText": "And we keep having to swivel the telescope to avoid the sun. I'm gonna try to switch to the shift with lots of little stars instead of one big one.",
+      "publishDate": "2026-12-23",
+      "sortIndex": 1797984000
+    },
     {
       "id": "xkcd-3340",
       "title": "Landing Rockets",
