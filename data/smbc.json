@@ -1,7 +1,17 @@
 {
   "source": "smbc",
-  "updatedAt": "2026-12-24T13:15:46Z",
+  "updatedAt": "2026-12-24T19:46:24Z",
   "comics": [
+    {
+      "id": "smbc-fly",
+      "title": "Fly",
+      "pageUrl": "https://www.smbc-comics.com/comic/fly",
+      "imageUrl": "https://www.smbc-comics.com/comics/1798095490-20261223.webp",
+      "altText": "Kelly said the last panel was too much, but she looks so serene.",
+      "publishDate": "2026-12-24",
+      "sortIndex": 1798129200,
+      "bonusPageUrl": "https://www.smbc-comics.com/comic/fly"
+    },
     {
       "id": "smbc-mime-3",
       "title": "Mime",
