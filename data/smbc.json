@@ -1,7 +1,17 @@
 {
   "source": "smbc",
-  "updatedAt": "2026-12-25T13:04:27Z",
+  "updatedAt": "2026-12-25T19:33:37Z",
   "comics": [
+    {
+      "id": "smbc-pray-4",
+      "title": "Pray",
+      "pageUrl": "https://www.smbc-comics.com/comic/pray-4",
+      "imageUrl": "https://www.smbc-comics.com/comics/1798180123-20261225.webp",
+      "altText": "FATALITYYY",
+      "publishDate": "2026-12-25",
+      "sortIndex": 1798215600,
+      "bonusPageUrl": "https://www.smbc-comics.com/comic/pray-4"
+    },
     {
       "id": "smbc-fly",
       "title": "Fly",
