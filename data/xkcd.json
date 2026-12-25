@@ -1,7 +1,16 @@
 {
   "source": "xkcd",
-  "updatedAt": "2026-12-25T04:42:58Z",
+  "updatedAt": "2026-12-25T13:04:27Z",
   "comics": [
+    {
+      "id": "xkcd-3342",
+      "title": "Triple Slit Experiment",
+      "pageUrl": "https://xkcd.com/3342/",
+      "imageUrl": "https://imgs.xkcd.com/comics/triple_slit_experiment.png",
+      "altText": "Finally, we can add a third slit to all our tiny experiments and stop having to worry about the stupid wavefunction.",
+      "publishDate": "2026-12-25",
+      "sortIndex": 1798156800
+    },
     {
       "id": "xkcd-3341",
       "title": "Observatory",
