@@ -1,7 +1,27 @@
 {
   "source": "smbc",
-  "updatedAt": "2026-12-27T18:42:17Z",
+  "updatedAt": "2026-12-27T23:29:43Z",
   "comics": [
+    {
+      "id": "smbc-unhappy",
+      "title": "Unhappy",
+      "pageUrl": "https://www.smbc-comics.com/comic/unhappy",
+      "imageUrl": "https://www.smbc-comics.com/comics/1798410294-20261227.webp",
+      "altText": "Late in life he discovers his true passion was playing Solitaire on company time.",
+      "publishDate": "2026-12-27",
+      "sortIndex": 1798388400,
+      "bonusPageUrl": "https://www.smbc-comics.com/comic/unhappy"
+    },
+    {
+      "id": "smbc-models",
+      "title": "Models",
+      "pageUrl": "https://www.smbc-comics.com/comic/models",
+      "imageUrl": "https://www.smbc-comics.com/comics/1798402792-20261226.webp",
+      "altText": "Just because you Econ doesn’t mean you Eshould.",
+      "publishDate": "2026-12-26",
+      "sortIndex": 1798302000,
+      "bonusPageUrl": "https://www.smbc-comics.com/comic/models"
+    },
     {
       "id": "smbc-pray-4",
       "title": "Pray",
