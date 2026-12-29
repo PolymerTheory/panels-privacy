@@ -1,7 +1,17 @@
 {
   "source": "smbc",
-  "updatedAt": "2026-12-29T09:06:40Z",
+  "updatedAt": "2026-12-29T17:42:52Z",
   "comics": [
+    {
+      "id": "smbc-words-words-words",
+      "title": "Words Words Words",
+      "pageUrl": "https://www.smbc-comics.com/comic/words-words-words",
+      "imageUrl": "https://www.smbc-comics.com/comics/1798517856-20261229.webp",
+      "altText": "I like to read Beyond The Headline.",
+      "publishDate": "2026-12-29",
+      "sortIndex": 1798561200,
+      "bonusPageUrl": "https://www.smbc-comics.com/comic/words-words-words"
+    },
     {
       "id": "smbc-lean-in",
       "title": "Lean In",
