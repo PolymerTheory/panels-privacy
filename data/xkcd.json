@@ -1,7 +1,16 @@
 {
   "source": "xkcd",
-  "updatedAt": "2026-12-29T00:26:45Z",
+  "updatedAt": "2026-12-29T09:06:40Z",
   "comics": [
+    {
+      "id": "xkcd-3343",
+      "title": "Leap Seconds",
+      "pageUrl": "https://xkcd.com/3343/",
+      "imageUrl": "https://imgs.xkcd.com/comics/leap_seconds.png",
+      "altText": "Authorities are planning to mitigate the damage by adding extra leap days; after February 394th, 2028, we'll be back on schedule.",
+      "publishDate": "2026-12-28",
+      "sortIndex": 1798416000
+    },
     {
       "id": "xkcd-3342",
       "title": "Triple Slit Experiment",
