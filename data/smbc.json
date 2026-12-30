@@ -1,7 +1,17 @@
 {
   "source": "smbc",
-  "updatedAt": "2026-12-30T13:41:23Z",
+  "updatedAt": "2026-12-30T20:32:52Z",
   "comics": [
+    {
+      "id": "smbc-emotion-5",
+      "title": "Emotion",
+      "pageUrl": "https://www.smbc-comics.com/comic/emotion-5",
+      "imageUrl": "https://www.smbc-comics.com/comics/1798600615-20261230.webp",
+      "altText": "Later he outsources all ego to developing world laborers and achieves total oneness.",
+      "publishDate": "2026-12-30",
+      "sortIndex": 1798647600,
+      "bonusPageUrl": "https://www.smbc-comics.com/comic/emotion-5"
+    },
     {
       "id": "smbc-words-words-words",
       "title": "Words Words Words",
