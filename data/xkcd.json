@@ -1,7 +1,16 @@
 {
   "source": "xkcd",
-  "updatedAt": "2026-12-31T02:09:28Z",
+  "updatedAt": "2026-12-31T11:56:10Z",
   "comics": [
+    {
+      "id": "xkcd-3344",
+      "title": "Full Control",
+      "pageUrl": "https://xkcd.com/3344/",
+      "imageUrl": "https://imgs.xkcd.com/comics/full_control.png",
+      "altText": "Unfortunately, the correlation was exactly zero; the field of statistics is grappling with the news that the null hypothesis is correct after all.",
+      "publishDate": "2026-12-30",
+      "sortIndex": 1798588800
+    },
     {
       "id": "xkcd-3343",
       "title": "Leap Seconds",
