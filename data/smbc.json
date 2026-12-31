@@ -1,7 +1,17 @@
 {
   "source": "smbc",
-  "updatedAt": "2026-12-31T11:56:11Z",
+  "updatedAt": "2026-12-31T19:36:07Z",
   "comics": [
+    {
+      "id": "smbc-hero",
+      "title": "Hero",
+      "pageUrl": "https://www.smbc-comics.com/comic/hero",
+      "imageUrl": "https://www.smbc-comics.com/comics/1798678899-20261231.webp",
+      "altText": "Grant me that it's clever the way he enters by going up then coming right back down.",
+      "publishDate": "2026-12-31",
+      "sortIndex": 1798734000,
+      "bonusPageUrl": "https://www.smbc-comics.com/comic/hero"
+    },
     {
       "id": "smbc-emotion-5",
       "title": "Emotion",
