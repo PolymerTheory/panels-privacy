@@ -1,7 +1,16 @@
 {
   "source": "xkcd",
-  "updatedAt": "2027-01-01T23:19:21Z",
+  "updatedAt": "2027-01-02T04:54:57Z",
   "comics": [
+    {
+      "id": "xkcd-3345",
+      "title": "Cover",
+      "pageUrl": "https://xkcd.com/3345/",
+      "imageUrl": "https://imgs.xkcd.com/comics/cover.png",
+      "altText": "You CAN generally judge the amount of Sonic the Hedgehog erotic fanfiction in a book by its cover, although the exceptions to that rule are probably all pretty fun.",
+      "publishDate": "2027-01-01",
+      "sortIndex": 1798761600
+    },
     {
       "id": "xkcd-3344",
       "title": "Full Control",
